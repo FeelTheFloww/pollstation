@@ -2,6 +2,8 @@
 
 **English** | [Français](README.fr.md)
 
+![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-009688?logo=fastapi&logoColor=white) ![SQLAlchemy](https://img.shields.io/badge/SQLAlchemy-D71F00?logo=sqlalchemy&logoColor=white) ![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)
+
 A polls & votes REST API built with **FastAPI**, **SQLAlchemy** and **Pydantic**, following a layered architecture (controllers → services → DAO → models).
 
 ## Quick start
@@ -38,3 +40,17 @@ The API runs at http://localhost:8000 — interactive Swagger docs at http://loc
 Business rules return proper HTTP codes: `400` (rule violation), `404` (not found), `409` (conflict: closed poll, duplicate vote, delete with votes), `422` (invalid body).
 
 Full request/response examples are documented in the [French README](README.fr.md) and in the Swagger UI.
+
+---
+
+## 🗺️ Roadmap
+
+- [ ] Unit and integration tests (pytest + httpx)
+- [ ] JWT authentication for poll administration
+- [ ] Dockerfile + docker-compose
+- [ ] Pagination and rate limiting
+- [ ] Simple web frontend
+
+## License
+
+[MIT](LICENSE)
